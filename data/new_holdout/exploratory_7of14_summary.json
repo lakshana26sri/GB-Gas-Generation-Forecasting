@@ -1,0 +1,94 @@
+{
+  "note": "Exploratory policy selected after inspecting this test window; not a fresh holdout.",
+  "days": 10,
+  "dates": [
+    "2026-12-05",
+    "2026-12-06",
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-12",
+    "2026-12-13",
+    "2026-12-14"
+  ],
+  "metrics": {
+    "residual_demand_baseline": {
+      "mae_mw": 4537.440625,
+      "rmse_mw": 5587.492293851882,
+      "wape_pct": 31.601636283912352,
+      "bias_mw": 225.93645833333332,
+      "periods": 480
+    },
+    "ridge": {
+      "mae_mw": 5780.9329273670255,
+      "rmse_mw": 7038.857282212488,
+      "wape_pct": 40.2621113642331,
+      "bias_mw": -164.9096386903276,
+      "periods": 480
+    },
+    "gradient_boosting": {
+      "mae_mw": 5031.297326275394,
+      "rmse_mw": 6267.3742779590875,
+      "wape_pct": 35.04116996377792,
+      "bias_mw": -352.23275256897955,
+      "periods": 480
+    },
+    "two_day_persistence": {
+      "mae_mw": 4829.497916666666,
+      "rmse_mw": 6582.01459645272,
+      "wape_pct": 33.63570991001396,
+      "bias_mw": 2468.5979166666666,
+      "periods": 480
+    }
+  },
+  "skips": [
+    {
+      "date": "2026-12-01",
+      "reason": "target features or outturn unavailable"
+    },
+    {
+      "date": "2026-12-02",
+      "reason": "target features or outturn unavailable"
+    },
+    {
+      "date": "2026-12-03",
+      "reason": "target features or outturn unavailable"
+    },
+    {
+      "date": "2026-12-04",
+      "reason": "target features or outturn unavailable"
+    }
+  ],
+  "feature_omissions": [
+    {
+      "date": "2026-11-09",
+      "reason": "lag 2 unavailable or clock-change mismatch"
+    },
+    {
+      "date": "2026-11-10",
+      "reason": "lag 2 unavailable or clock-change mismatch"
+    },
+    {
+      "date": "2026-11-11",
+      "reason": "lag 7 unavailable or clock-change mismatch"
+    },
+    {
+      "date": "2026-11-12",
+      "reason": "lag 7 unavailable or clock-change mismatch"
+    },
+    {
+      "date": "2026-11-13",
+      "reason": "lag 7 unavailable or clock-change mismatch"
+    },
+    {
+      "date": "2026-11-14",
+      "reason": "lag 7 unavailable or clock-change mismatch"
+    },
+    {
+      "date": "2026-11-15",
+      "reason": "lag 7 unavailable or clock-change mismatch"
+    }
+  ]
+}
