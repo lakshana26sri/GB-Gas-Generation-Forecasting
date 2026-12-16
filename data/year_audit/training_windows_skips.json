@@ -1,0 +1,498 @@
+[
+  {
+    "date": "2026-02-01",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-02-02",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-02-03",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-02-04",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-02-05",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-02-06",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-02-07",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-03-05",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-03-07",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-03-08",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-03-09",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-03-10",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-03-11",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-03-12",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-03-13",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-03-14",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-03-15",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-03-16",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-03-17",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-03-18",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-03-19",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-03-20",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-03-21",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-03-22",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-03-23",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-03-24",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-03-25",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-03-26",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-03-27",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-03-28",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-03-29",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-03-30",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-03-31",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-04-01",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-04-02",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-04-03",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-04-05",
+    "reason": "daylight-saving baseline mismatch"
+  },
+  {
+    "date": "2026-05-05",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-05-07",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-05-08",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-05-09",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-05-10",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-05-11",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-05-12",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-05-13",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-05-14",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-05-15",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-05-16",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-05-17",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-05-18",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-05-19",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-05-20",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-05-21",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-05-22",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-05-23",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-05-24",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-05-25",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-05-26",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-05-27",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-05-28",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-05-29",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-05-30",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-05-31",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-06-01",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-06-02",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-06-03",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-08-23",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-08-25",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-08-26",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-08-27",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-08-28",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-08-29",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-08-30",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-08-31",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-09-01",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-09-02",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-09-03",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-09-04",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-09-05",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-09-06",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-09-07",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-09-08",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-09-09",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-09-10",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-09-11",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-09-12",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-09-13",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-09-14",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-09-15",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-09-16",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-09-17",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-09-18",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-09-19",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-09-20",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-09-21",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-10-16",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-10-18",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-10-19",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-10-20",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-10-21",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-10-22",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-10-23",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-10-24",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-10-25",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-10-26",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-10-27",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-10-28",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-10-29",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-10-30",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-10-31",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-11-01",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-11-02",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-11-03",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-11-04",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-11-05",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-11-06",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-11-07",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-11-08",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-11-09",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-11-10",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-11-11",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-11-12",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-11-13",
+    "reason": "missing data in common 28-day training window"
+  },
+  {
+    "date": "2026-11-14",
+    "reason": "missing data in common 28-day training window"
+  }
+]

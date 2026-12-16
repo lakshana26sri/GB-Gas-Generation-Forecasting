@@ -1,0 +1,266 @@
+{
+  "start": "2025-11-16",
+  "end": "2026-11-15",
+  "holdout_start": "2026-10-17",
+  "requested_days": 365,
+  "complete_days": 360,
+  "failures": [
+    {
+      "date": "2026-01-09",
+      "error": "Forecasts not available by 2026-01-08T18:00:00+00:00 for 2026-01-09."
+    },
+    {
+      "date": "2026-03-05",
+      "error": "Forecasts not available by 2026-03-04T18:00:00+00:00 for 2026-03-05."
+    },
+    {
+      "date": "2026-05-05",
+      "error": "Incomplete half-hour forecast for 2026-05-05; expected 48 periods."
+    },
+    {
+      "date": "2026-08-23",
+      "error": "Incomplete half-hour forecast for 2026-08-23; expected 48 periods."
+    },
+    {
+      "date": "2026-10-16",
+      "error": "Incomplete half-hour forecast for 2026-10-16; expected 48 periods."
+    }
+  ],
+  "development_days": 291,
+  "development": [
+    {
+      "model": "predicted_mw",
+      "mae_mw": 2321.86,
+      "rmse_mw": 2953.31,
+      "bias_mw": -136.26,
+      "periods": 13968
+    },
+    {
+      "model": "baseline_2d_mw",
+      "mae_mw": 4130.08,
+      "rmse_mw": 5501.95,
+      "bias_mw": -101.42,
+      "periods": 13968
+    },
+    {
+      "model": "baseline_7d_mw",
+      "mae_mw": 4168.16,
+      "rmse_mw": 5475.38,
+      "bias_mw": 79.63,
+      "periods": 13968
+    }
+  ],
+  "development_skips": [
+    {
+      "date": "2026-01-09",
+      "reason": "missing target or required consecutive training day"
+    },
+    {
+      "date": "2026-01-11",
+      "reason": "missing target or required consecutive training day"
+    },
+    {
+      "date": "2026-01-12",
+      "reason": "missing target or required consecutive training day"
+    },
+    {
+      "date": "2026-01-13",
+      "reason": "missing target or required consecutive training day"
+    },
+    {
+      "date": "2026-01-14",
+      "reason": "missing target or required consecutive training day"
+    },
+    {
+      "date": "2026-01-15",
+      "reason": "missing target or required consecutive training day"
+    },
+    {
+      "date": "2026-01-16",
+      "reason": "missing target or required consecutive training day"
+    },
+    {
+      "date": "2026-01-17",
+      "reason": "missing target or required consecutive training day"
+    },
+    {
+      "date": "2026-03-05",
+      "reason": "missing target or required consecutive training day"
+    },
+    {
+      "date": "2026-03-07",
+      "reason": "missing target or required consecutive training day"
+    },
+    {
+      "date": "2026-03-08",
+      "reason": "missing target or required consecutive training day"
+    },
+    {
+      "date": "2026-03-09",
+      "reason": "missing target or required consecutive training day"
+    },
+    {
+      "date": "2026-03-10",
+      "reason": "missing target or required consecutive training day"
+    },
+    {
+      "date": "2026-03-11",
+      "reason": "missing target or required consecutive training day"
+    },
+    {
+      "date": "2026-03-12",
+      "reason": "missing target or required consecutive training day"
+    },
+    {
+      "date": "2026-03-13",
+      "reason": "missing target or required consecutive training day"
+    },
+    {
+      "date": "2026-03-29",
+      "reason": "daylight-saving baseline clock mismatch"
+    },
+    {
+      "date": "2026-03-31",
+      "reason": "daylight-saving baseline clock mismatch"
+    },
+    {
+      "date": "2026-04-05",
+      "reason": "daylight-saving baseline clock mismatch"
+    },
+    {
+      "date": "2026-05-05",
+      "reason": "missing target or required consecutive training day"
+    },
+    {
+      "date": "2026-05-07",
+      "reason": "missing target or required consecutive training day"
+    },
+    {
+      "date": "2026-05-08",
+      "reason": "missing target or required consecutive training day"
+    },
+    {
+      "date": "2026-05-09",
+      "reason": "missing target or required consecutive training day"
+    },
+    {
+      "date": "2026-05-10",
+      "reason": "missing target or required consecutive training day"
+    },
+    {
+      "date": "2026-05-11",
+      "reason": "missing target or required consecutive training day"
+    },
+    {
+      "date": "2026-05-12",
+      "reason": "missing target or required consecutive training day"
+    },
+    {
+      "date": "2026-05-13",
+      "reason": "missing target or required consecutive training day"
+    },
+    {
+      "date": "2026-08-23",
+      "reason": "missing target or required consecutive training day"
+    },
+    {
+      "date": "2026-08-25",
+      "reason": "missing target or required consecutive training day"
+    },
+    {
+      "date": "2026-08-26",
+      "reason": "missing target or required consecutive training day"
+    },
+    {
+      "date": "2026-08-27",
+      "reason": "missing target or required consecutive training day"
+    },
+    {
+      "date": "2026-08-28",
+      "reason": "missing target or required consecutive training day"
+    },
+    {
+      "date": "2026-08-29",
+      "reason": "missing target or required consecutive training day"
+    },
+    {
+      "date": "2026-08-30",
+      "reason": "missing target or required consecutive training day"
+    },
+    {
+      "date": "2026-08-31",
+      "reason": "missing target or required consecutive training day"
+    },
+    {
+      "date": "2026-10-16",
+      "reason": "missing target or required consecutive training day"
+    }
+  ],
+  "holdout_days": 20,
+  "holdout": [
+    {
+      "model": "predicted_mw",
+      "mae_mw": 3724.67,
+      "rmse_mw": 4633.05,
+      "bias_mw": -1212.71,
+      "periods": 960
+    },
+    {
+      "model": "baseline_2d_mw",
+      "mae_mw": 4378.74,
+      "rmse_mw": 5803.68,
+      "bias_mw": -189.69,
+      "periods": 960
+    },
+    {
+      "model": "baseline_7d_mw",
+      "mae_mw": 7744.02,
+      "rmse_mw": 8719.07,
+      "bias_mw": -2478.32,
+      "periods": 960
+    }
+  ],
+  "holdout_skips": [
+    {
+      "date": "2026-10-18",
+      "reason": "missing target or required consecutive training day"
+    },
+    {
+      "date": "2026-10-19",
+      "reason": "missing target or required consecutive training day"
+    },
+    {
+      "date": "2026-10-20",
+      "reason": "missing target or required consecutive training day"
+    },
+    {
+      "date": "2026-10-21",
+      "reason": "missing target or required consecutive training day"
+    },
+    {
+      "date": "2026-10-22",
+      "reason": "missing target or required consecutive training day"
+    },
+    {
+      "date": "2026-10-23",
+      "reason": "missing target or required consecutive training day"
+    },
+    {
+      "date": "2026-10-24",
+      "reason": "missing target or required consecutive training day"
+    },
+    {
+      "date": "2026-10-25",
+      "reason": "daylight-saving baseline clock mismatch"
+    },
+    {
+      "date": "2026-10-27",
+      "reason": "daylight-saving baseline clock mismatch"
+    },
+    {
+      "date": "2026-11-01",
+      "reason": "daylight-saving baseline clock mismatch"
+    }
+  ],
+  "note": "Inputs selected as of preceding-day 18:00 UK; FUELHH outturn snapshot fixed at 18:00 UK on the day following settlement, available for training and scoring. No guarantee source exposes all prior revisions; inspect provenance."
+}

@@ -1,0 +1,48 @@
+{
+  "start": "2026-11-26",
+  "end": "2026-11-29",
+  "days": 2,
+  "metrics": [
+    {
+      "model": "predicted_mw",
+      "mae_mw": 2181.78,
+      "rmse_mw": 2767.12,
+      "bias_mw": -1593.38,
+      "periods": 96
+    },
+    {
+      "model": "baseline_2d_mw",
+      "mae_mw": 1825.23,
+      "rmse_mw": 2316.38,
+      "bias_mw": -1588.6,
+      "periods": 96
+    },
+    {
+      "model": "baseline_7d_mw",
+      "mae_mw": 2100.85,
+      "rmse_mw": 2489.94,
+      "bias_mw": -1750.27,
+      "periods": 96
+    }
+  ],
+  "skips": [
+    {
+      "date": "2026-11-28",
+      "reason": "missing target or required consecutive training day"
+    },
+    {
+      "date": "2026-11-29",
+      "reason": "missing target or required consecutive training day"
+    }
+  ],
+  "failures": [
+    {
+      "day": "2026-11-28",
+      "reason": "Forecasts not available by 2026-11-27T18:00:00+00:00 for 2026-11-28."
+    },
+    {
+      "day": "2026-11-29",
+      "reason": "Missing forecast data/fields for 2026-11-29."
+    }
+  ]
+}
