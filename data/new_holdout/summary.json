@@ -1,0 +1,163 @@
+{
+  "start": "2026-12-01",
+  "end": "2026-12-14",
+  "requested_days": 14,
+  "results": {
+    "strict_14": {
+      "days": 0,
+      "error": "No eligible evaluation days"
+    },
+    "flexible_10": {
+      "days": 0,
+      "error": "No eligible evaluation days"
+    },
+    "seven_day_original": {
+      "days": 2,
+      "dates": [
+        "2026-12-13",
+        "2026-12-14"
+      ],
+      "metrics": [
+        {
+          "model": "predicted_mw",
+          "mae_mw": 2884.17,
+          "rmse_mw": 3567.72,
+          "bias_mw": 1027.81,
+          "periods": 96
+        },
+        {
+          "model": "baseline_2d_mw",
+          "mae_mw": 4985.77,
+          "rmse_mw": 6372.24,
+          "bias_mw": 4691.92,
+          "periods": 96
+        },
+        {
+          "model": "baseline_7d_mw",
+          "mae_mw": 12306.88,
+          "rmse_mw": 12906.19,
+          "bias_mw": 12306.88,
+          "periods": 96
+        }
+      ],
+      "skips": [
+        {
+          "date": "2026-12-01",
+          "reason": "missing target or required consecutive training day"
+        },
+        {
+          "date": "2026-12-02",
+          "reason": "missing target or required consecutive training day"
+        },
+        {
+          "date": "2026-12-03",
+          "reason": "missing target or required consecutive training day"
+        },
+        {
+          "date": "2026-12-04",
+          "reason": "missing target or required consecutive training day"
+        },
+        {
+          "date": "2026-12-05",
+          "reason": "missing target or required consecutive training day"
+        },
+        {
+          "date": "2026-12-06",
+          "reason": "missing target or required consecutive training day"
+        },
+        {
+          "date": "2026-12-07",
+          "reason": "missing target or required consecutive training day"
+        },
+        {
+          "date": "2026-12-08",
+          "reason": "missing target or required consecutive training day"
+        },
+        {
+          "date": "2026-12-09",
+          "reason": "missing target or required consecutive training day"
+        },
+        {
+          "date": "2026-12-10",
+          "reason": "missing target or required consecutive training day"
+        },
+        {
+          "date": "2026-12-11",
+          "reason": "missing target or required consecutive training day"
+        },
+        {
+          "date": "2026-12-12",
+          "reason": "missing target or required consecutive training day"
+        }
+      ]
+    }
+  },
+  "input_failures": [
+    {
+      "date": "2026-11-28",
+      "input": "forecast",
+      "reason": "Forecasts not available by 2026-11-27T18:00:00+00:00 for 2026-11-28."
+    },
+    {
+      "date": "2026-11-29",
+      "input": "forecast",
+      "reason": "Missing forecast data/fields for 2026-11-29."
+    },
+    {
+      "date": "2026-12-02",
+      "input": "forecast",
+      "reason": "Missing forecast data/fields for 2026-12-02."
+    },
+    {
+      "date": "2026-12-01",
+      "input": "forecast",
+      "reason": "Missing forecast data/fields for 2026-12-01."
+    },
+    {
+      "date": "2026-11-30",
+      "input": "forecast",
+      "reason": "Missing forecast data/fields for 2026-11-30."
+    },
+    {
+      "date": "2026-12-03",
+      "input": "forecast",
+      "reason": "Missing forecast data/fields for 2026-12-03."
+    },
+    {
+      "date": "2026-12-04",
+      "input": "forecast",
+      "reason": "Missing forecast data/fields for 2026-12-04."
+    }
+  ],
+  "feature_omissions": [
+    {
+      "date": "2026-11-09",
+      "reason": "lag 2 unavailable or clock-change mismatch"
+    },
+    {
+      "date": "2026-11-10",
+      "reason": "lag 2 unavailable or clock-change mismatch"
+    },
+    {
+      "date": "2026-11-11",
+      "reason": "lag 7 unavailable or clock-change mismatch"
+    },
+    {
+      "date": "2026-11-12",
+      "reason": "lag 7 unavailable or clock-change mismatch"
+    },
+    {
+      "date": "2026-11-13",
+      "reason": "lag 7 unavailable or clock-change mismatch"
+    },
+    {
+      "date": "2026-11-14",
+      "reason": "lag 7 unavailable or clock-change mismatch"
+    },
+    {
+      "date": "2026-11-15",
+      "reason": "lag 7 unavailable or clock-change mismatch"
+    }
+  ],
+  "note": "Recent data reconstructed retrospectively from available vintages, not a prospective logged forecast. Samples differ between policies. Forecast cutoff 18:00 UK previous day; outturn fixed to following-day 18:00 UK. No guarantee all historical revisions are retained."
+}

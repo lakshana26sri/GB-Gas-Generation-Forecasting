@@ -32,6 +32,8 @@ The included derived `data/year_audit/daily_inputs.csv.gz` supports the model co
 
 The diagnostics script groups saved flexible-policy retrospective errors by month and settlement period. These are descriptive, not a new holdout or proof of improved accuracy. Missing or invalid availability timestamps now cause the comparison pipeline to fail closed; this cannot establish whether Elexon retained every historical revision.
 
+In a later pre-specified 1–14 December check, the original model scored only two days because of missing inputs; the prior 14-day policies scored none. A subsequent exploratory seven-of-fourteen-day rule covered 10 days, but both machine-learning models had higher MAE than the residual-demand and persistence baselines on that sample. See the [December check](docs/december_2026_check.md) for dates, results and caveats.
+
 For example, gradient-boosting MAE in the saved flexible-policy sample varies from approximately 1,680 MW in March (28 days) to 3,380 MW in November (14 days). The changing dates and unequal sample sizes prevent a causal interpretation; the range shows why a single overall MAE can conceal variation.
 
 Contains BMRS data © Elexon Limited copyright and database right 2025–2026, subject to the [BMRS data licence](https://www.elexon.co.uk/bsc/data/balancing-mechanism-reporting-agent/copyright-licence-bmrs-data/) and [API terms](https://www.elexon.co.uk/bsc/data/balancing-mechanism-reporting-agent/copyright-licence-use-bmrs-api/). The software licence does not override data terms. This independent work is not endorsed by Elexon.
