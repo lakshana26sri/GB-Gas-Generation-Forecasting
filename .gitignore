@@ -4,3 +4,4 @@ __pycache__/
 data/year_audit/raw/
 data/new_holdout/raw/
 data/new_holdout/*.log
+data/prospective_snapshots/
